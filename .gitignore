@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+
+# Environment Variables
+
+.env
+
+.env.*
+
+!.env.example
+
+.env
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# Alembic
+alembic/versions/*.pyc
+
+# Secrets
+*.pem
+*.key.env
